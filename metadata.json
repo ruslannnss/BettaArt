@@ -1,0 +1,6 @@
+{
+  "name": "BettaArt Gallery",
+  "description": "A premium visual gallery for high-end Betta fish specimens, featuring curation, categories, and an admin management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

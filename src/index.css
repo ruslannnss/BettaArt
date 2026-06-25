@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display-lg: "EB Garamond", serif;
+  --font-body-lg: "Hanken Grotesk", sans-serif;
+  --font-body-md: "Hanken Grotesk", sans-serif;
+  --font-metadata: "Hanken Grotesk", sans-serif;
+  --font-headline-md: "EB Garamond", serif;
+  --font-headline-lg-mobile: "EB Garamond", serif;
+  --font-headline-lg: "EB Garamond", serif;
+  --font-label-caps: "JetBrains Mono", monospace;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom Color System for Chromatic Fin */
+  --color-deep-void: #020617;
+  --color-ivory-white: #F8FAFC;
+  --color-electric-blue: #0EA5E9;
+  --color-vibrant-magenta: #F472B6;
+  --color-surface-slate: #1E293B;
+
+  --color-surface-container-low: #0d1c2d;
+  --color-surface-container: #122131;
+  --color-surface-container-high: #1c2b3c;
+  --color-surface-container-highest: #273647;
+}
+
+@utility glass-panel {
+  background-color: rgba(5, 20, 36, 0.8);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(39, 54, 71, 0.5);
+}
+
+@layer base {
+  body {
+    background-color: #020617; /* deep-void */
+    color: #d4e4fa; /* on-surface */
+    font-family: var(--font-sans);
+  }
+
+  /* Custom scrollbar matching cinematic theme */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #020617;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #273647;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3f465c;
+  }
+}
+
